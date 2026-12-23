@@ -3,9 +3,10 @@ const TRABAJOS = [
     titulo: "Conciliador CFDI",
     fecha: "2026-12",
     descripcion:
-      "Herramienta web que lee y valida facturas XML del SAT (CFDI 3.3 y 4.0), las concilia con el estado de cuenta del banco y genera un reporte en Excel con gráficas.",
-    etiquetas: ["Python", "FastAPI", "pandas", "SQLite", "Chart.js"],
+      "Herramienta web y de escritorio que valida facturas XML del SAT (CFDI 3.3 y 4.0), las concilia con el banco, clasifica en qué se gasta, ordena facturas y PDF en carpetas y genera reportes en Excel.",
+    etiquetas: ["Python", "FastAPI", "pandas", "SQLite", "Chart.js", "PyInstaller"],
     archivo: "https://conciliador-cfdi.onrender.com/",
+    descarga: "https://github.com/joseflm7/conciliador-cfdi/releases/latest",
     repo: "https://github.com/joseflm7/conciliador-cfdi"
   },
   {
