@@ -1,5 +1,14 @@
 const TRABAJOS = [
   {
+    titulo: "Agenda de barbería",
+    fecha: "2026-12",
+    descripcion:
+      "Sistema de citas: reserva en línea desde el celular, agenda por barbero con usuarios y roles, recordatorios por correo y reportes de ingresos, ocupación y horas pico. Sin citas empalmadas, ni con reservas simultáneas.",
+    etiquetas: ["React", "FastAPI", "PostgreSQL", "Docker", "GitHub Actions"],
+    archivo: "https://agenda-barberia-t937.onrender.com/",
+    repo: "https://github.com/joseflm7/agenda-barberia"
+  },
+  {
     titulo: "Expediente Aduanal",
     fecha: "2026-12",
     descripcion:
