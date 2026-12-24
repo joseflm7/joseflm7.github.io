@@ -1,5 +1,15 @@
 const TRABAJOS = [
   {
+    titulo: "Expediente Aduanal",
+    fecha: "2026-12",
+    descripcion:
+      "Lee pedimentos y facturas, incluso escaneados (OCR), encuentra cada herramienta por número de serie, revisa que el pedimento esté pagado, explica cada clave del pedimento y arma el expediente de exportación con Excel para revisión.",
+    etiquetas: ["Python", "FastAPI", "Tesseract OCR", "OpenCV", "SQLite", "Docker"],
+    archivo: "https://expediente-aduanal.onrender.com/",
+    descarga: "https://github.com/joseflm7/expediente-aduanal/releases/latest",
+    repo: "https://github.com/joseflm7/expediente-aduanal"
+  },
+  {
     titulo: "Conciliador CFDI",
     fecha: "2026-12",
     descripcion:
