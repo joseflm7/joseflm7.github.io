@@ -1,5 +1,41 @@
 const TRABAJOS = [
   {
+    titulo: "Libreta · administración para pymes",
+    fecha: "2026-12",
+    descripcion:
+      "Punto de venta e inventario para negocios de mostrador: arma el pedido de cada proveedor según lo que se vende, lleva el fiado con límite y estado de cuenta para el cliente, corte de caja a ciegas, ventas que no se pueden borrar y una pantalla de \"qué hacer hoy\". Excel mensual para el contador.",
+    etiquetas: ["React", "FastAPI", "SQLite", "PyInstaller", "GitHub Actions"],
+    descarga: "https://github.com/joseflm7/libreta/releases/latest",
+    repo: "https://github.com/joseflm7/libreta"
+  },
+  {
+    titulo: "Día 17 · sistema para despachos contables",
+    fecha: "2026-12",
+    descripcion:
+      "Descarga masiva de facturas del SAT (servicio web v1.5 con e.firma cifrada), papeles de trabajo de IVA e ISR, calendario de obligaciones de toda la cartera, alertas de proveedores EFOS (69-B), conciliación bancaria y portal para cada cliente.",
+    etiquetas: ["Python", "FastAPI", "React", "XML firmado", "SQLite", "PyInstaller"],
+    descarga: "https://github.com/joseflm7/dia17/releases/latest",
+    repo: "https://github.com/joseflm7/dia17"
+  },
+  {
+    titulo: "Jornada 40 · registro de la jornada laboral",
+    fecha: "2026-12",
+    descripcion:
+      "Checador hecho para la reforma de las 40 horas y las disposiciones de la STPS: registro con el celular (QR que cambia cada 30 s) o en una pantalla con PIN, horas extra con los límites de cada año, libro inalterable con huellas SHA-256 y exportación en JSON, CSV y PDF.",
+    etiquetas: ["Python", "FastAPI", "React", "SQLite", "PyInstaller", "GitHub Actions"],
+    descarga: "https://github.com/joseflm7/jornada40/releases/latest",
+    repo: "https://github.com/joseflm7/jornada40"
+  },
+  {
+    titulo: "Prospecta · buscador de clientes",
+    fecha: "2026-12",
+    descripcion:
+      "Herramienta de escritorio que busca negocios locales en Google Places y OpenStreetMap, detecta qué les falta (página web, fotos, reseñas, horario), arma un mensaje personalizado y lleva el seguimiento, los proyectos vendidos y las visitas de cada página. Se actualiza sola.",
+    etiquetas: ["Python", "FastAPI", "React", "Google Places API", "Cloudflare Analytics"],
+    descarga: "https://github.com/joseflm7/prospecta/releases/latest",
+    repo: "https://github.com/joseflm7/prospecta"
+  },
+  {
     titulo: "Agenda de barbería",
     fecha: "2026-12",
     descripcion:
