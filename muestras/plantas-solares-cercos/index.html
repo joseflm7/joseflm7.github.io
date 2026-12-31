@@ -376,14 +376,22 @@ function calcCerco() {
   const cable = Math.ceil(m * hilos * 1.08);
   const aisl = postes * hilos;
   const largo = m * hilos;
-  const joules = uso === 'rancho' ? (m > 2000 ? 4 : m > 800 ? 2 : 1) : (largo > 1200 ? 2 : 1);
+  // Energizadores de seguridad se venden por metros de alambre (p. ej. 0.5 J = 500 m = 100 m a 5 hilos)
+  let equipo, joules;
+  if (uso === 'rancho') {
+    const km = largo / 1000;
+    [joules, equipo] = km <= 5 ? [2, 'ganadero 2 J (hasta 5 km)'] : km <= 8 ? [4, 'ganadero 4 J (hasta 8 km)'] : [10, 'ganadero de 10 J o más (a revisar)'];
+  } else {
+    [joules, equipo] = largo <= 500 ? [0.5, '0.5 J (hasta 500 m de alambre)'] : largo <= 2500 ? [1, '1 J (hasta 2,500 m de alambre)']
+      : largo <= 3500 ? [1.2, '1.2 J (hasta 3,500 m de alambre)'] : [2, '2 equipos o uno mayor (más de 3,500 m)'];
+  }
   const mat = [
     [uso === 'rancho' ? 'Postes o estacones' : 'Soportes para barda', fmt(postes) + ' pzas'],
     ['Alambre de alta tensión', fmt(cable) + ' m'],
     ['Aisladores', fmt(aisl) + ' pzas'],
-    ['Energizador', joules + ' J' + (sinluz ? ' con panel y batería' : '')],
-    ['Sistema de tierra física', (uso === 'rancho' ? 3 : 2) + ' varillas'],
-    ['Letreros de advertencia', Math.max(2, Math.ceil(m / 15)) + ' pzas'],
+    ['Energizador', equipo + (sinluz ? ', con panel y batería' : '')],
+    ['Tierra física (varilla de cobre)', '3 varillas'],
+    ['Letreros de advertencia', Math.max(2, Math.ceil(m / (uso === 'rancho' ? 100 : 15))) + ' pzas'],
   ];
   if (porton) mat.push(['Kit de paso para portón', '1 juego']);
   if (alarma) mat.push(['Sirena con aviso al celular', '1 pza']);
