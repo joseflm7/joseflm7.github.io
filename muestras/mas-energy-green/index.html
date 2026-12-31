@@ -1,410 +1,694 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-MX">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Mas Energy Green · Energía solar en Tuxtepec</title>
-<meta name="description" content="Paneles solares para casa y negocio en San Juan Bautista Tuxtepec, Oaxaca. Cotiza por WhatsApp.">
+<title>Mas Energy Green · Paneles solares en Tuxtepec | Calcula tu ahorro</title>
+<meta name="description" content="Paneles solares para casa y negocio en San Juan Bautista Tuxtepec, Oaxaca. Calcula en 30 segundos cuántos paneles necesitas y cuánto puedes ahorrar en tu recibo de CFE.">
+<meta name="theme-color" content="#071f33">
+<!-- Vista previa al compartir por WhatsApp y Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Mas Energy Green · ¿Cuánto puedes ahorrar con paneles solares?">
+<meta property="og:description" content="Calcula en 30 segundos cuántos paneles necesitas y cuánto bajaría tu recibo de luz en Tuxtepec.">
+<meta property="og:image" content="https://joseflm7.github.io/muestras/mas-energy-green/vista-previa.jpg">
+<meta property="og:url" content="https://joseflm7.github.io/muestras/mas-energy-green/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23c4e538'/%3E%3Cpath d='M22 7 12 22h7l-2 11 11-16h-7z' fill='%23071f33'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Datos estructurados: ayudan a que Google entienda el negocio (búsquedas locales y Maps) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Mas Energy Green",
+  "description": "Empresa de energía solar: instalación de paneles solares para casas y negocios en Tuxtepec, Oaxaca.",
+  "telephone": "+52 287 118 2231",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Libertad 1717, La Piragua",
+    "addressLocality": "San Juan Bautista Tuxtepec",
+    "addressRegion": "Oaxaca",
+    "postalCode": "68310",
+    "addressCountry": "MX"
+  },
+  "areaServed": "San Juan Bautista Tuxtepec y Cuenca del Papaloapan",
+  "url": "https://joseflm7.github.io/muestras/mas-energy-green/"
+}
+</script>
 <style>
-  :root {
-    --verde: #b8d630;
-    --verde-2: #9cc21c;
-    --azul: #0e3a5c;
-    --azul-2: #0a2a44;
-    --turquesa: #12a7a0;
-    --tinta: #13212e;
-    --gris: #5b6876;
-    --claro: #f4f8f1;
-    --radio: 18px;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; font-family: Inter, system-ui, sans-serif; color: var(--tinta); background: #fff; line-height: 1.55; }
-  h1, h2, h3, .marca, .btn { font-family: Montserrat, Inter, sans-serif; }
-  h1, h2, h3 { line-height: 1.12; margin: 0 0 .6rem; }
-  a { color: inherit; }
-  img, svg { display: block; max-width: 100%; }
-  .envoltura { width: min(1140px, 92vw); margin: 0 auto; }
+:root{
+  --noche:#071f33; --azul:#0c3554; --azul-2:#124a72; --lima:#c4e538; --lima-2:#a9cc1f; --turq:#19b3a6;
+  --sol:#ffd54a; --tinta:#0f1d2a; --gris:#5a6877; --gris-2:#8b97a3; --linea:#e4e9ee; --hueso:#f5f8f2; --rojo:#e5533d;
+  --r:20px; --sombra:0 18px 50px rgba(7,31,51,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--tinta);background:#fff;line-height:1.55;overflow-x:hidden}
+h1,h2,h3,.f-titulo,.btn,.cifra{font-family:Montserrat,Inter,sans-serif}
+h1,h2,h3{line-height:1.1;margin:0 0 .7rem;letter-spacing:-.015em}
+a{color:inherit}
+.env{width:min(1160px,92vw);margin:0 auto}
+.oculto-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
-  /* aviso de muestra */
-  .muestra { background: #fff3c4; color: #5a4500; font-size: .85rem; text-align: center; padding: .45rem 1rem; }
+/* ------------ aviso de muestra (solo para la propuesta) */
+.aviso{background:#fff4c7;color:#4e3d00;font-size:.84rem;display:flex;gap:.8rem;justify-content:center;align-items:center;padding:.5rem 1rem;flex-wrap:wrap;text-align:center}
+.aviso button{font:inherit;font-weight:700;background:#4e3d00;color:#fff4c7;border:0;border-radius:999px;padding:.3rem .8rem;cursor:pointer}
 
-  /* barra */
-  header.barra { position: sticky; top: 0; z-index: 20; background: rgba(10, 42, 68, .96); backdrop-filter: blur(8px); }
-  .barra .envoltura { display: flex; align-items: center; justify-content: space-between; height: 70px; }
-  .marca { display: flex; align-items: center; gap: .6rem; color: #fff; text-decoration: none; font-weight: 800; letter-spacing: .02em; }
-  .marca small { display: block; font-weight: 600; font-size: .62rem; letter-spacing: .18em; color: var(--verde); }
-  .menu { display: flex; gap: 1.6rem; align-items: center; }
-  .menu a { color: #d6e4ef; text-decoration: none; font-weight: 500; font-size: .95rem; }
-  .menu a:hover { color: #fff; }
-  .btn { display: inline-flex; align-items: center; gap: .55rem; padding: .85rem 1.4rem; border-radius: 999px; font-weight: 700; text-decoration: none;
-    border: 0; cursor: pointer; font-size: 1rem; transition: transform .15s, box-shadow .15s; }
-  .btn:hover { transform: translateY(-2px); }
-  .btn.verde { background: var(--verde); color: var(--azul-2); box-shadow: 0 8px 24px rgba(184, 214, 48, .35); }
-  .btn.borde { border: 2px solid rgba(255, 255, 255, .5); color: #fff; }
-  .btn.chico { padding: .55rem 1rem; font-size: .9rem; }
+/* ------------ barra */
+.barra{position:sticky;top:0;z-index:40;background:rgba(7,31,51,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+.barra .env{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:.65rem;color:#fff;text-decoration:none;font-family:Montserrat;font-weight:800;letter-spacing:.03em;font-size:1rem}
+.marca small{display:block;font-size:.6rem;letter-spacing:.22em;color:var(--lima);font-weight:700}
+.nav{display:flex;align-items:center;gap:1.7rem}
+.nav a{color:#c9d8e4;text-decoration:none;font-weight:500;font-size:.94rem}
+.nav a:hover{color:#fff}
+.nav a.btn{color:var(--noche)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.9rem 1.45rem;border-radius:999px;font-weight:800;font-size:1rem;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-lima{background:var(--lima);color:var(--noche);box-shadow:0 10px 28px rgba(196,229,56,.35)}
+.btn-lima:hover{background:#d3f04a}
+.btn-borde{color:#fff;border:2px solid rgba(255,255,255,.35)}
+.btn-borde:hover{border-color:#fff}
+.btn-oscuro{background:var(--noche);color:#fff}
+.btn-chico{padding:.6rem 1.05rem;font-size:.9rem}
 
-  /* portada */
-  .portada { position: relative; overflow: hidden; color: #fff;
-    background: radial-gradient(1200px 600px at 85% 10%, rgba(18, 167, 160, .45), transparent 60%),
-                linear-gradient(160deg, var(--azul) 0%, var(--azul-2) 70%); }
-  .portada .envoltura { display: grid; grid-template-columns: 1.05fr 1fr; gap: 3rem; align-items: center; padding: 5rem 0 6rem; }
-  .etiqueta { display: inline-block; background: rgba(184, 214, 48, .15); color: var(--verde); border: 1px solid rgba(184, 214, 48, .4);
-    padding: .35rem .9rem; border-radius: 999px; font-size: .85rem; font-weight: 600; margin-bottom: 1.2rem; }
-  .portada h1 { font-size: clamp(2.3rem, 5vw, 3.7rem); font-weight: 900; letter-spacing: -.02em; }
-  .portada h1 em { font-style: normal; color: var(--verde); }
-  .portada p.lema { font-size: 1.2rem; color: #cfe0ec; max-width: 34rem; margin: 0 0 2rem; }
-  .acciones { display: flex; flex-wrap: wrap; gap: .8rem; }
-  .datos-rapidos { display: flex; gap: 2rem; margin-top: 2.4rem; color: #cfe0ec; font-size: .92rem; flex-wrap: wrap; }
-  .datos-rapidos strong { display: block; color: #fff; font-family: Montserrat; font-size: 1.05rem; }
-  .ilustracion { position: relative; }
-  .ilustracion svg { width: 100%; height: auto; filter: drop-shadow(0 30px 50px rgba(0, 0, 0, .35)); }
-  .ola { position: absolute; bottom: -1px; left: 0; width: 100%; height: 70px; }
+/* ------------ portada */
+.portada{position:relative;color:#fff;overflow:hidden;background:
+  radial-gradient(900px 520px at 88% -5%,rgba(255,213,74,.28),transparent 60%),
+  radial-gradient(800px 600px at 10% 110%,rgba(25,179,166,.25),transparent 60%),
+  linear-gradient(180deg,var(--noche) 0%,#0a2c47 100%)}
+.portada .env{display:grid;grid-template-columns:1.02fr .98fr;gap:3.2rem;align-items:center;padding:4.6rem 0 5.6rem}
+.chip{display:inline-flex;align-items:center;gap:.5rem;background:rgba(196,229,56,.12);border:1px solid rgba(196,229,56,.35);color:var(--lima);padding:.38rem .9rem;border-radius:999px;font-size:.84rem;font-weight:600}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--lima);box-shadow:0 0 0 4px rgba(196,229,56,.2);animation:pulso 2s infinite}
+@keyframes pulso{50%{box-shadow:0 0 0 8px rgba(196,229,56,0)}}
+.portada h1{font-size:clamp(2.35rem,5.2vw,4rem);font-weight:900;margin:1.1rem 0 1.1rem}
+.portada h1 span{color:var(--lima)}
+.portada .lema{font-size:1.16rem;color:#c3d4e2;max-width:33rem;margin:0 0 2rem}
+.acciones{display:flex;flex-wrap:wrap;gap:.8rem}
+.confianza{display:flex;gap:1.8rem;margin-top:2.4rem;flex-wrap:wrap}
+.confianza div{display:flex;gap:.6rem;align-items:center;color:#c3d4e2;font-size:.9rem}
+.confianza strong{color:#fff;display:block;font-family:Montserrat;font-size:.98rem}
+.confianza svg{flex:none}
 
-  section { padding: 5.5rem 0; }
-  .titulo-seccion { text-align: center; max-width: 44rem; margin: 0 auto 3rem; }
-  .titulo-seccion .pre { color: var(--turquesa); font-weight: 700; letter-spacing: .14em; font-size: .8rem; text-transform: uppercase; font-family: Montserrat; }
-  .titulo-seccion h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); font-weight: 800; margin-top: .4rem; }
-  .titulo-seccion p { color: var(--gris); font-size: 1.08rem; margin: 0; }
+/* tarjeta de cálculo rápido en la portada */
+.recibo{position:relative;background:#fff;color:var(--tinta);border-radius:26px;padding:1.7rem 1.7rem 1.5rem;box-shadow:0 40px 80px rgba(0,0,0,.35)}
+.recibo::before{content:"";position:absolute;inset:-14px -14px auto auto;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,var(--sol),rgba(255,213,74,0) 70%);z-index:-1}
+.recibo .tit{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+.recibo .tit h2{font-size:1.15rem;margin:0}
+.etq{font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--turq);font-family:Montserrat}
+.barras{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:end;height:190px;margin:.6rem 0 .3rem;padding:0 .4rem;border-bottom:2px solid var(--linea)}
+.barra-col{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:.4rem}
+.barra-col .valor{font-family:Montserrat;font-weight:800;font-size:1.15rem}
+.barra-col .col{width:72%;border-radius:12px 12px 4px 4px;transition:height .6s cubic-bezier(.2,.8,.2,1)}
+.col-antes{background:linear-gradient(180deg,#ff8a6b,var(--rojo))}
+.col-despues{background:linear-gradient(180deg,#d9f36b,var(--lima-2))}
+.barras-pie{display:grid;grid-template-columns:1fr 1fr;text-align:center;font-size:.85rem;color:var(--gris);margin-bottom:1rem}
+.recibo .resumen{background:var(--hueso);border-radius:14px;padding:.9rem 1rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.recibo .resumen b{font-family:Montserrat;font-size:1.45rem;color:#4f7a00}
+.recibo .resumen span{font-size:.85rem;color:var(--gris)}
+.recibo .nota{font-size:.76rem;color:var(--gris-2);margin:.8rem 0 0}
+.ola{display:block;width:100%;height:60px;margin-top:-1px}
 
-  /* beneficios */
-  .beneficios { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
-  .beneficio { background: var(--claro); border-radius: var(--radio); padding: 2rem 1.8rem; }
-  .beneficio .ico { width: 58px; height: 58px; border-radius: 16px; display: grid; place-items: center; background: var(--azul); margin-bottom: 1.2rem; }
-  .beneficio h3 { font-size: 1.25rem; }
-  .beneficio p { color: var(--gris); margin: 0; }
+section{padding:5.6rem 0}
+.cabeza{max-width:46rem;margin:0 auto 3rem;text-align:center}
+.cabeza h2{font-size:clamp(1.85rem,3.6vw,2.75rem);font-weight:800}
+.cabeza p{color:var(--gris);font-size:1.08rem;margin:0}
 
-  /* servicios */
-  .servicios-fondo { background: var(--claro); }
-  .servicios { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; }
-  .servicio { background: #fff; border-radius: var(--radio); overflow: hidden; display: grid; grid-template-columns: 170px 1fr; box-shadow: 0 10px 30px rgba(14, 58, 92, .07); }
-  .servicio .arte { background: linear-gradient(150deg, var(--azul), var(--turquesa)); display: grid; place-items: center; padding: 1rem; }
-  .servicio .texto { padding: 1.6rem 1.6rem 1.7rem; }
-  .servicio h3 { font-size: 1.2rem; }
-  .servicio p { color: var(--gris); margin: 0 0 .9rem; font-size: .97rem; }
-  .servicio a { color: var(--azul); font-weight: 700; text-decoration: none; font-size: .93rem; }
+/* ------------ calculadora */
+.calc-fondo{background:var(--hueso)}
+.calc{display:grid;grid-template-columns:.95fr 1.05fr;gap:1.6rem;align-items:start}
+.panel{background:#fff;border-radius:24px;padding:2rem;box-shadow:var(--sombra)}
+.campo{margin-bottom:1.5rem}
+.campo label,.campo .lbl{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:.95rem;margin-bottom:.55rem;color:#22323f}
+.campo .ayuda{font-weight:500;font-size:.8rem;color:var(--gris-2)}
+.segmentos{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;background:var(--hueso);padding:.35rem;border-radius:14px}
+.segmentos label{margin:0;justify-content:center;padding:.7rem;border-radius:10px;cursor:pointer;font-weight:700;color:var(--gris);font-size:.95rem}
+.segmentos input{position:absolute;opacity:0;pointer-events:none}
+.segmentos label:has(input:checked){background:#fff;color:var(--tinta);box-shadow:0 2px 8px rgba(7,31,51,.1)}
+.segmentos label:has(input:focus-visible){outline:3px solid rgba(25,179,166,.5)}
+.entrada{display:flex;align-items:center;border:1.5px solid #d6dee6;border-radius:14px;overflow:hidden;background:#fff}
+.entrada:focus-within{border-color:var(--turq);box-shadow:0 0 0 4px rgba(25,179,166,.15)}
+.entrada span{padding:0 .9rem;color:var(--gris);font-weight:600;background:#f6f8fa;align-self:stretch;display:flex;align-items:center}
+.entrada input,select{flex:1;border:0;font:inherit;font-size:1.1rem;font-weight:700;padding:.8rem .9rem;min-width:0;background:transparent;color:var(--tinta)}
+select{border:1.5px solid #d6dee6;border-radius:14px;width:100%;font-size:1rem;font-weight:600;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%235a6877' stroke-width='2.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right 1rem center no-repeat;padding-right:2.6rem}
+input:focus,select:focus{outline:none}
+input[type=range]{width:100%;accent-color:var(--turq);margin-top:.7rem}
+.donde{display:flex;gap:.7rem;align-items:flex-start;font-size:.84rem;color:var(--gris);background:#eef8f7;border-radius:12px;padding:.8rem .9rem}
+.donde svg{flex:none;margin-top:.1rem}
 
-  /* pasos */
-  .pasos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; counter-reset: paso; }
-  .paso { position: relative; padding: 1.8rem 1.4rem; border-radius: var(--radio); border: 1px solid #e3eae4; }
-  .paso::before { counter-increment: paso; content: counter(paso); font-family: Montserrat; font-weight: 900; font-size: 1.1rem; color: var(--azul-2);
-    background: var(--verde); width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 1rem; }
-  .paso h3 { font-size: 1.08rem; }
-  .paso p { color: var(--gris); margin: 0; font-size: .95rem; }
+.resultados{background:var(--noche);color:#fff;border-radius:24px;padding:2rem;position:relative;overflow:hidden}
+.resultados::after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(255,213,74,.25),transparent 70%)}
+.resultados h3{font-size:1.05rem;color:#b9cbd9;font-weight:700;margin-bottom:.2rem}
+.ahorro{font-family:Montserrat;font-weight:900;font-size:clamp(2.4rem,5vw,3.4rem);color:var(--lima);line-height:1}
+.ahorro small{font-size:1rem;color:#b9cbd9;font-weight:600}
+.rejilla{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1.5rem 0}
+.dato-r{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:1rem}
+.dato-r .cifra{font-size:1.5rem;font-weight:800;display:block}
+.dato-r span{font-size:.82rem;color:#a9bccb}
+.paneles-vis{display:flex;flex-wrap:wrap;gap:4px;margin:.4rem 0 0}
+.paneles-vis i{width:16px;height:24px;border-radius:3px;background:linear-gradient(160deg,#2f78c4,#103c6b);border:1px solid #5ea2e6;display:block}
+.dac{margin:1.2rem 0 1.4rem}
+.dac .fila{display:flex;justify-content:space-between;font-size:.85rem;color:#b9cbd9;margin-bottom:.45rem}
+.medidor{height:12px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}
+.medidor i{display:block;height:100%;border-radius:999px;transition:width .6s,background .3s}
+.dac p{font-size:.85rem;margin:.55rem 0 0;color:#d8e4ee}
+.resultados .btn{width:100%}
+.letra-chica{font-size:.75rem;color:#8ea4b6;margin:.9rem 0 0}
 
-  /* cotizador */
-  .cotiza { background: linear-gradient(150deg, var(--azul) 0%, var(--azul-2) 100%); color: #fff; }
-  .cotiza .envoltura { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
-  .cotiza h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); font-weight: 800; }
-  .cotiza p { color: #cfe0ec; font-size: 1.08rem; }
-  .cotiza ul { padding: 0; list-style: none; margin: 1.4rem 0 0; display: grid; gap: .7rem; }
-  .cotiza li { display: flex; gap: .7rem; align-items: center; color: #e6f0f6; }
-  .cotiza li::before { content: ""; width: 22px; height: 22px; border-radius: 50%; flex: none;
-    background: var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%230a2a44' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat; }
-  form.tarjeta { background: #fff; color: var(--tinta); border-radius: 22px; padding: 2rem; box-shadow: 0 30px 60px rgba(0, 0, 0, .3); display: grid; gap: 1rem; }
-  form.tarjeta h3 { font-size: 1.3rem; margin: 0; }
-  label { display: grid; gap: .35rem; font-weight: 600; font-size: .9rem; color: #2b3a48; }
-  input, select { font: inherit; padding: .8rem .9rem; border: 1.5px solid #d7dee5; border-radius: 12px; width: 100%; background: #fff; }
-  input:focus, select:focus { outline: 3px solid rgba(18, 167, 160, .35); border-color: var(--turquesa); }
-  .dos-campos { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
-  .opciones { display: flex; gap: .6rem; }
-  .opciones label { flex: 1; display: flex; align-items: center; justify-content: center; gap: .4rem; border: 1.5px solid #d7dee5; border-radius: 12px;
-    padding: .75rem; cursor: pointer; font-weight: 600; }
-  .opciones input { width: auto; }
-  .opciones label:has(input:checked) { border-color: var(--turquesa); background: #e9f7f6; }
-  form .btn { justify-content: center; width: 100%; }
-  .pequeno { font-size: .8rem; color: var(--gris); text-align: center; margin: 0; }
+/* ------------ beneficios */
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.tarjeta{background:#fff;border:1px solid var(--linea);border-radius:var(--r);padding:1.9rem 1.7rem;transition:transform .2s,box-shadow .2s}
+.tarjeta:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+.icono{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--noche);margin-bottom:1.2rem}
+.tarjeta h3{font-size:1.2rem}
+.tarjeta p{color:var(--gris);margin:0}
 
-  /* opiniones */
-  .opiniones { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2.5rem; align-items: center; background: var(--claro); border-radius: 26px; padding: 3rem; }
-  .estrellas { color: #f5b700; font-size: 1.8rem; letter-spacing: .15rem; }
-  .opiniones h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; }
-  .opiniones p { color: var(--gris); }
-  .qr { background: #fff; border-radius: 20px; padding: 1.6rem; text-align: center; box-shadow: 0 10px 30px rgba(14, 58, 92, .08); }
-  .qr svg { margin: 0 auto 1rem; }
-  .qr strong { display: block; font-family: Montserrat; margin-bottom: .2rem; }
-  .qr small { color: var(--gris); }
+/* ------------ tuxtepec */
+.tux{background:linear-gradient(135deg,var(--azul),var(--noche));color:#fff;border-radius:28px;padding:3.2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+.tux h2{font-size:clamp(1.7rem,3.2vw,2.4rem);font-weight:800}
+.tux p{color:#c3d4e2}
+.tux ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
+.tux li{display:flex;gap:.7rem;align-items:flex-start}
+.tux li::before{content:"";flex:none;width:22px;height:22px;margin-top:.1rem;border-radius:50%;background:var(--lima) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23071f33' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.limites{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:1.6rem}
+.limites h3{font-size:1rem;color:#b9cbd9}
+.limites table{width:100%;border-collapse:collapse;font-size:.95rem}
+.limites td{padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.limites td:last-child{text-align:right;font-family:Montserrat;font-weight:800;color:var(--lima)}
+.limites small{display:block;color:#8ea4b6;margin-top:.8rem;font-size:.78rem}
 
-  /* ubicación */
-  .ubicacion { display: grid; grid-template-columns: 1fr 1.3fr; gap: 2rem; align-items: stretch; }
-  .contacto { display: grid; gap: 1rem; align-content: start; }
-  .dato { display: flex; gap: 1rem; align-items: flex-start; padding: 1.1rem 1.2rem; border-radius: 16px; border: 1px solid #e3eae4; }
-  .dato .ico { width: 44px; height: 44px; border-radius: 12px; background: var(--claro); display: grid; place-items: center; flex: none; }
-  .dato strong { display: block; font-family: Montserrat; }
-  .dato span { color: var(--gris); }
-  .contacto .btn { justify-content: center; }
-  .mapa { border-radius: 22px; overflow: hidden; min-height: 360px; background: #e9eef1; }
-  .mapa iframe { width: 100%; height: 100%; min-height: 360px; border: 0; }
+/* ------------ servicios */
+.servicios{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.serv{border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--linea);display:flex;flex-direction:column}
+.serv .arte{height:140px;display:grid;place-items:center;background:linear-gradient(150deg,var(--azul-2),var(--turq))}
+.serv .txt{padding:1.3rem 1.3rem 1.5rem;flex:1;display:flex;flex-direction:column}
+.serv h3{font-size:1.08rem}
+.serv p{color:var(--gris);font-size:.93rem;margin:0 0 1rem;flex:1}
+.serv a{font-weight:700;color:var(--azul);text-decoration:none;font-size:.92rem}
 
-  footer { background: var(--azul-2); color: #a9c0d2; padding: 2.4rem 0; font-size: .9rem; }
-  footer .envoltura { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; align-items: center; }
-  footer a { color: #fff; }
+/* ------------ proceso */
+.linea-tiempo{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;position:relative}
+.linea-tiempo::before{content:"";position:absolute;left:6%;right:6%;top:27px;height:3px;background:repeating-linear-gradient(90deg,var(--lima) 0 12px,transparent 12px 20px)}
+.paso{position:relative;text-align:center;padding:0 .6rem}
+.paso .num{width:56px;height:56px;border-radius:50%;background:var(--noche);color:var(--lima);display:grid;place-items:center;margin:0 auto 1.1rem;font-family:Montserrat;font-weight:900;font-size:1.25rem;border:4px solid #fff;box-shadow:0 0 0 3px var(--lima)}
+.paso h3{font-size:1.05rem}
+.paso p{color:var(--gris);font-size:.93rem;margin:0}
 
-  .flotante { position: fixed; right: 20px; bottom: 20px; z-index: 30; width: 62px; height: 62px; border-radius: 50%; background: #25d366;
-    display: grid; place-items: center; box-shadow: 0 10px 30px rgba(0, 0, 0, .25); }
-  .flotante:hover { transform: scale(1.06); }
+/* ------------ galería */
+.galeria{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 200px;gap:1rem}
+.foto{border-radius:18px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:1rem;color:#fff;font-weight:600;font-size:.88rem}
+.foto:first-child{grid-row:span 2}
+.foto span{background:rgba(7,31,51,.7);backdrop-filter:blur(4px);padding:.35rem .7rem;border-radius:999px}
+.f1{background:linear-gradient(160deg,rgba(7,31,51,.1),rgba(7,31,51,.45)),repeating-linear-gradient(115deg,#1e5a96 0 46px,#9cc6ee 46px 49px),#1e5a96}
+.f2{background:linear-gradient(140deg,#2b6c62,#5fb3a0)}
+.f3{background:linear-gradient(140deg,#d89b3e,#f3cf6e)}
+.f4{background:linear-gradient(140deg,#1a4569,#3e7fb4)}
+.f5{background:linear-gradient(140deg,#6f8a1d,#b6d43a)}
+.galeria-nota{font-size:.85rem;color:var(--gris-2);text-align:center;margin-top:1rem}
 
-  @media (max-width: 900px) {
-    .menu a:not(.btn) { display: none; }
-    .portada .envoltura, .cotiza .envoltura, .opiniones, .ubicacion { grid-template-columns: 1fr; }
-    .portada .envoltura { padding: 3rem 0 5rem; gap: 2rem; }
-    .beneficios, .servicios, .pasos { grid-template-columns: 1fr; }
-    .servicio { grid-template-columns: 110px 1fr; }
-    .opiniones { padding: 2rem 1.4rem; }
-    section { padding: 4rem 0; }
-  }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .flotante { transition: none; } }
+/* ------------ reseñas */
+.resenas{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;background:var(--hueso);border-radius:28px;padding:3rem}
+.estrellas{display:flex;gap:.25rem;margin-bottom:.8rem}
+.resenas h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800}
+.resenas p{color:var(--gris)}
+.qr{background:#fff;border-radius:22px;padding:1.6rem;text-align:center;box-shadow:var(--sombra)}
+.qr strong{display:block;font-family:Montserrat;margin-top:.8rem}
+.qr small{color:var(--gris)}
+
+/* ------------ preguntas */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:.8rem}
+details{background:#fff;border:1px solid var(--linea);border-radius:16px;padding:0 1.3rem;transition:box-shadow .2s}
+details[open]{box-shadow:var(--sombra)}
+summary{cursor:pointer;list-style:none;padding:1.15rem 0;font-weight:700;font-size:1.02rem;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;color:var(--turq);font-weight:400;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--gris);margin:0 0 1.2rem}
+
+/* ------------ contacto */
+.contacto{display:grid;grid-template-columns:1fr 1.25fr;gap:1.6rem}
+.datos{display:grid;gap:.9rem;align-content:start}
+.dato{display:flex;gap:1rem;padding:1.1rem 1.2rem;border-radius:16px;border:1px solid var(--linea);align-items:flex-start}
+.dato .ic{width:46px;height:46px;border-radius:14px;background:var(--hueso);display:grid;place-items:center;flex:none}
+.dato strong{display:block;font-family:Montserrat}
+.dato span{color:var(--gris)}
+.mapa{border-radius:24px;overflow:hidden;min-height:380px;background:#e7edf1}
+.mapa iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+footer{background:var(--noche);color:#a3b8c9;padding:2.6rem 0 6rem;font-size:.9rem}
+footer .env{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;align-items:center}
+footer a{color:#fff}
+
+/* ------------ botones fijos */
+.flotante{position:fixed;right:20px;bottom:22px;z-index:45;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.25);transition:transform .2s}
+.flotante:hover{transform:scale(1.07)}
+.barra-movil{display:none}
+
+/* ------------ panel "qué incluye" de la propuesta */
+.propuesta{position:fixed;inset:0;z-index:60;background:rgba(7,31,51,.55);display:none;align-items:center;justify-content:center;padding:1rem}
+.propuesta.abierta{display:flex}
+.propuesta .caja{background:#fff;border-radius:24px;max-width:560px;width:100%;max-height:88vh;overflow:auto;padding:2rem;position:relative}
+.propuesta h2{font-size:1.4rem}
+.propuesta ul{padding-left:1.1rem;margin:0;display:grid;gap:.65rem;color:#2b3a47}
+.propuesta .cerrar{position:absolute;top:1rem;right:1rem;background:var(--hueso);border:0;width:38px;height:38px;border-radius:50%;font-size:1.3rem;cursor:pointer}
+
+/* ------------ aparición al hacer scroll */
+.aparece{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.aparece.visible{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .nav a:not(.btn){display:none}
+  .portada .env,.calc,.tux,.resenas,.contacto{grid-template-columns:1fr}
+  .portada .env{padding:2.8rem 0 4.4rem;gap:2.2rem}
+  .tres{grid-template-columns:1fr}
+  .servicios{grid-template-columns:1fr 1fr}
+  .linea-tiempo{grid-template-columns:1fr 1fr;row-gap:2rem}
+  .linea-tiempo::before{display:none}
+  .galeria{grid-template-columns:1fr 1fr;grid-template-rows:160px 160px 160px}
+  .foto:first-child{grid-column:span 2;grid-row:auto}
+  .tux,.resenas{padding:2rem 1.4rem}
+  section{padding:4rem 0}
+}
+@media (max-width:640px){
+  .marca{font-size:.86rem;gap:.5rem}.marca small{font-size:.52rem;letter-spacing:.14em}.marca svg{width:34px;height:34px}
+  .nav .btn{padding:.5rem .85rem;font-size:.82rem}
+  .servicios{grid-template-columns:1fr}
+  .flotante{display:none}
+  .barra-movil{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:.5rem;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;padding:.6rem .7rem calc(.6rem + env(safe-area-inset-bottom));box-shadow:0 -8px 24px rgba(7,31,51,.12)}
+  .barra-movil a{display:flex;flex-direction:column;align-items:center;gap:.15rem;font-size:.75rem;font-weight:700;text-decoration:none;color:var(--tinta);padding:.35rem;border-radius:12px}
+  .barra-movil a.principal{background:var(--lima);color:var(--noche);flex-direction:row;justify-content:center;font-size:.9rem}
+  .rejilla{grid-template-columns:1fr 1fr}
+  .panel,.resultados{padding:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.aparece{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<div class="muestra" role="note">Muestra de diseño para Mas Energy Green · los textos y las imágenes son de ejemplo y se ajustan con la información del negocio</div>
+<div class="aviso" role="note">
+  <span><b>Propuesta de diseño</b> para Mas Energy Green · textos de ejemplo, se ajustan con su información</span>
+  <button type="button" id="ver-propuesta">¿Qué incluye esta página?</button>
+</div>
 
 <header class="barra">
-  <div class="envoltura">
-    <a class="marca" href="#inicio" aria-label="Mas Energy Green, inicio">
-      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#b8d630"/><path d="M22 7 12 22h7l-2 11 11-16h-7z" fill="#0a2a44"/></svg>
-      <span>MÁS ENERGY GREEN<small>ENERGÍA SOLAR</small></span>
+  <div class="env">
+    <a class="marca" href="#inicio" aria-label="Mas Energy Green, ir al inicio">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#c4e538"/><path d="M22 7 12 22h7l-2 11 11-16h-7z" fill="#071f33"/></svg>
+      <span>MÁS ENERGY GREEN<small>ENERGÍA SOLAR · TUXTEPEC</small></span>
     </a>
-    <nav class="menu" aria-label="Secciones">
+    <nav class="nav" aria-label="Secciones">
+      <a href="#calculadora">Calcula tu ahorro</a>
       <a href="#servicios">Servicios</a>
-      <a href="#proceso">Cómo trabajamos</a>
-      <a href="#ubicacion">Ubicación</a>
-      <a class="btn verde chico" href="#cotiza">Cotiza gratis</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn-lima btn-chico" href="#calculadora">Cotiza gratis</a>
     </nav>
   </div>
 </header>
 
 <main id="inicio">
-  <!-- PORTADA -->
-  <section class="portada">
-    <div class="envoltura">
-      <div>
-        <span class="etiqueta">☀ Energía solar en Tuxtepec</span>
-        <h1>Ahorra energía y <em>evita multas</em> con paneles solares</h1>
-        <p class="lema">Instalamos sistemas solares para casas y negocios en San Juan Bautista Tuxtepec y la región. Te cotizamos con tu recibo de luz.</p>
-        <div class="acciones">
-          <a class="btn verde" href="#cotiza">Quiero mi cotización</a>
-          <a class="btn borde" href="tel:+522871182231">Llamar: 287 118 2231</a>
+
+<!-- ================= PORTADA ================= -->
+<section class="portada" style="padding:0">
+  <div class="env">
+    <div>
+      <span class="chip"><i></i>Instalaciones en Tuxtepec y la Cuenca</span>
+      <h1>Ahorra energía y <span>evita multas</span> en tu recibo de luz</h1>
+      <p class="lema">Paneles solares para tu casa o negocio. Con tu recibo de CFE te decimos cuántos paneles necesitas, cuánto cuestan y en cuánto tiempo los recuperas.</p>
+      <div class="acciones">
+        <a class="btn btn-lima" href="#calculadora">Calcular mi ahorro</a>
+        <a class="btn btn-borde" href="tel:+522871182231">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          287 118 2231</a>
+      </div>
+      <div class="confianza">
+        <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#c4e538" stroke-width="1.8" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>Trámite con CFE</strong>Te acompañamos</span></div>
+        <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#c4e538" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><strong>Empresa local</strong>Av. Libertad 1717</span></div>
+      </div>
+    </div>
+
+    <div class="recibo aparece" aria-live="polite">
+      <div class="tit"><h2>Tu recibo bimestral</h2><span class="etq">Ejemplo</span></div>
+      <div class="barras" aria-hidden="true">
+        <div class="barra-col"><span class="valor" id="p-antes">$4,200</span><div class="col col-antes" id="p-col-antes" style="height:85%"></div></div>
+        <div class="barra-col"><span class="valor" id="p-despues">$420</span><div class="col col-despues" id="p-col-despues" style="height:9%"></div></div>
+      </div>
+      <div class="barras-pie"><span>Hoy, sin paneles</span><span>Con paneles solares</span></div>
+      <div class="resumen"><div><span>Ahorro aproximado al año</span><br><b id="p-ahorro">$22,680</b></div><a class="btn btn-oscuro btn-chico" href="#calculadora">Calcula el tuyo</a></div>
+      <p class="nota">Ejemplo con un consumo de 1,500 kWh al bimestre. Calcula tu caso abajo con tu recibo.</p>
+    </div>
+  </div>
+  <svg class="ola" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C360 75 1080-15 1440 30V60H0Z" fill="#f5f8f2"/></svg>
+</section>
+
+<!-- ================= CALCULADORA ================= -->
+<section class="calc-fondo" id="calculadora" style="padding-top:3.6rem">
+  <div class="env">
+    <div class="cabeza aparece">
+      <span class="etq">Calculadora solar</span>
+      <h2>¿Cuánto puedes ahorrar? Descúbrelo en 30 segundos</h2>
+      <p>Con dos datos de tu recibo de CFE te decimos cuántos paneles necesitas y en cuánto tiempo recuperas tu inversión.</p>
+    </div>
+
+    <div class="calc">
+      <form class="panel aparece" id="calc" onsubmit="return false">
+        <div class="campo">
+          <span class="lbl">¿Para dónde son?</span>
+          <div class="segmentos">
+            <label><input type="radio" name="tipo" value="casa" checked> Mi casa</label>
+            <label><input type="radio" name="tipo" value="negocio"> Mi negocio</label>
+          </div>
         </div>
-        <div class="datos-rapidos">
-          <div><strong>Casas y negocios</strong>Sistemas a la medida</div>
-          <div><strong>Av. Libertad 1717</strong>La Piragua, Tuxtepec</div>
+        <div class="campo">
+          <label for="kwh">Consumo del bimestre <span class="ayuda">en kWh</span></label>
+          <div class="entrada"><input id="kwh" type="number" inputmode="numeric" min="100" max="20000" step="10" value="1500"><span>kWh</span></div>
+          <input type="range" id="kwh-r" min="200" max="6000" step="50" value="1500" aria-label="Consumo del bimestre">
         </div>
-      </div>
-      <div class="ilustracion" aria-hidden="true">
-        <svg viewBox="0 0 560 440">
-          <defs>
-            <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d5d9b"/><stop offset="1" stop-color="#0b2f57"/></linearGradient>
-            <linearGradient id="techo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f8f1"/><stop offset="1" stop-color="#d9e4dc"/></linearGradient>
-            <radialGradient id="sol"><stop offset="0" stop-color="#fff6c2"/><stop offset=".55" stop-color="#ffd84a"/><stop offset="1" stop-color="#ffd84a" stop-opacity="0"/></radialGradient>
-          </defs>
-          <circle cx="455" cy="85" r="95" fill="url(#sol)"/>
-          <circle cx="455" cy="85" r="40" fill="#ffe266"/>
-          <!-- casa -->
-          <path d="M70 240 L280 110 L490 240 Z" fill="#12a7a0"/>
-          <rect x="100" y="238" width="360" height="170" rx="6" fill="url(#techo)"/>
-          <rect x="245" y="300" width="70" height="108" rx="6" fill="#0e3a5c"/>
-          <rect x="140" y="285" width="70" height="60" rx="6" fill="#bfe1ee"/>
-          <rect x="350" y="285" width="70" height="60" rx="6" fill="#bfe1ee"/>
-          <!-- paneles sobre el techo -->
-          <g transform="translate(120 152) skewX(-32) skewY(0)">
-            <g fill="url(#panel)" stroke="#c9e3ff" stroke-width="1.5">
-              <rect x="80" y="0" width="70" height="44" rx="3"/><rect x="156" y="0" width="70" height="44" rx="3"/><rect x="232" y="0" width="70" height="44" rx="3"/>
-              <rect x="80" y="50" width="70" height="44" rx="3"/><rect x="156" y="50" width="70" height="44" rx="3"/><rect x="232" y="50" width="70" height="44" rx="3"/>
-            </g>
-          </g>
-          <!-- rayos de energía -->
-          <path d="M400 150 l-28 40 h20 l-12 34 34-48 h-20 l14-26z" fill="#b8d630"/>
-          <!-- piso -->
-          <rect x="30" y="405" width="500" height="10" rx="5" fill="#b8d630" opacity=".65"/>
-        </svg>
+        <div class="campo">
+          <label for="pago">Total a pagar del bimestre <span class="ayuda">en pesos</span></label>
+          <div class="entrada"><span>$</span><input id="pago" type="number" inputmode="numeric" min="100" max="500000" step="10" value="4200"></div>
+        </div>
+        <div class="campo" id="campo-tarifa">
+          <label for="tarifa">Tu tarifa <span class="ayuda">viene en tu recibo</span></label>
+          <select id="tarifa">
+            <option value="850">Tarifa 1C</option>
+            <option value="1000">Tarifa 1D</option>
+            <option value="400">Tarifa 1B</option>
+            <option value="dac">Ya estoy en DAC</option>
+            <option value="0">No sé</option>
+          </select>
+        </div>
+        <div class="donde">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#19b3a6" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+          <span>En tu recibo, el consumo aparece como <b>“Energía (kWh)”</b> o en la tabla de consumo del periodo, y la tarifa arriba, junto a tus datos. Si pagas cada mes, pon el doble.</span>
+        </div>
+      </form>
+
+      <div class="resultados aparece" aria-live="polite">
+        <h3>Podrías ahorrar aproximadamente</h3>
+        <div class="ahorro"><span id="r-ahorro">$22,680</span> <small>al año</small></div>
+        <div class="rejilla">
+          <div class="dato-r"><span class="cifra" id="r-paneles">11</span><span>paneles de 550 W</span><div class="paneles-vis" id="r-vis" aria-hidden="true"></div></div>
+          <div class="dato-r"><span class="cifra" id="r-kwp">6.1 kW</span><span>potencia del sistema</span></div>
+          <div class="dato-r"><span class="cifra" id="r-techo">30 m²</span><span>de techo aproximado</span></div>
+          <div class="dato-r"><span class="cifra" id="r-recupera">5–7 años</span><span>para recuperar tu inversión</span></div>
+        </div>
+        <div class="dac" id="dac">
+          <div class="fila"><span>Tu consumo vs. el límite de la tarifa DAC</span><span id="dac-pct">88%</span></div>
+          <div class="medidor"><i id="dac-barra" style="width:88%;background:#ffb547"></i></div>
+          <p id="dac-txt"></p>
+        </div>
+        <a class="btn btn-lima" id="enviar" href="#" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#071f33" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.1 1.2z"/></svg>
+          Quiero mi cotización exacta</a>
+        <p class="letra-chica">Estimación orientativa: considera unas 4.5 horas de sol aprovechables al día en Tuxtepec y precios de mercado de $18,000 a $28,000 por kW instalado. La cotización exacta depende de tu techo, sombras y tarifa.</p>
       </div>
     </div>
-    <svg class="ola" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 360 90 1080 -10 1440 40 L1440 70 L0 70 Z" fill="#fff"/></svg>
-  </section>
+  </div>
+</section>
 
-  <!-- BENEFICIOS -->
-  <section>
-    <div class="envoltura">
-      <div class="titulo-seccion">
-        <span class="pre">¿Por qué energía solar?</span>
-        <h2>Tu techo puede pagar tu recibo de luz</h2>
-        <p>El sol produce la energía que usas de día, y lo que sobra se queda a tu favor con CFE.</p>
-      </div>
-      <div class="beneficios">
-        <article class="beneficio">
-          <div class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b8d630" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
-          <h3>Ahorra en tu recibo</h3>
-          <p>Reduce lo que pagas de luz cada bimestre, en tu casa o en tu negocio.</p>
-        </article>
-        <article class="beneficio">
-          <div class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b8d630" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
-          <h3>Evita tarifas altas</h3>
-          <p>Mantén tu consumo bajo control para no caer en las tarifas más caras de CFE.</p>
-        </article>
-        <article class="beneficio">
-          <div class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b8d630" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21c0-9 5-15 15-16-1 10-7 15-16 15"/><path d="M5 21l8-8"/></svg></div>
-          <h3>Energía limpia</h3>
-          <p>Produce tu propia electricidad y cuida el medio ambiente de Tuxtepec.</p>
-        </article>
-      </div>
+<!-- ================= BENEFICIOS ================= -->
+<section>
+  <div class="env">
+    <div class="cabeza aparece">
+      <span class="etq">¿Por qué energía solar?</span>
+      <h2>Tu techo puede pagar tu recibo de luz</h2>
+      <p>Los paneles producen tu energía de día y lo que sobra se queda a tu favor con CFE gracias al medidor bidireccional.</p>
     </div>
-  </section>
-
-  <!-- SERVICIOS -->
-  <section class="servicios-fondo" id="servicios">
-    <div class="envoltura">
-      <div class="titulo-seccion">
-        <span class="pre">Servicios</span>
-        <h2>Soluciones solares a tu medida</h2>
-      </div>
-      <div class="servicios">
-        <article class="servicio">
-          <div class="arte"><svg width="74" height="74" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></div>
-          <div class="texto"><h3>Paneles para casa</h3><p>Sistemas solares residenciales diseñados según tu consumo.</p><a href="#cotiza">Cotizar →</a></div>
-        </article>
-        <article class="servicio">
-          <div class="arte"><svg width="74" height="74" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"><path d="M3 21V9l6 3V9l6 3V5h6v16z"/><path d="M7 17h2M12 17h2M17 17h2"/></svg></div>
-          <div class="texto"><h3>Negocios y comercios</h3><p>Baja el gasto de luz de tu local, taller, oficina o bodega.</p><a href="#cotiza">Cotizar →</a></div>
-        </article>
-        <article class="servicio">
-          <div class="arte"><svg width="74" height="74" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div>
-          <div class="texto"><h3>Mantenimiento</h3><p>Limpieza y revisión para que tus paneles produzcan al máximo.</p><a href="#cotiza">Agendar →</a></div>
-        </article>
-        <article class="servicio">
-          <div class="arte"><svg width="74" height="74" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
-          <div class="texto"><h3>Asesoría y trámites</h3><p>Te acompañamos con el trámite de interconexión ante CFE.</p><a href="#cotiza">Preguntar →</a></div>
-        </article>
-      </div>
+    <div class="tres">
+      <article class="tarjeta aparece"><div class="icono"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c4e538" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Paga mucho menos de luz</h3><p>Usa el aire acondicionado sin miedo al recibo: el sol de Tuxtepec produce la energía que consumes.</p></article>
+      <article class="tarjeta aparece"><div class="icono"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c4e538" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div><h3>Sal o aléjate de la DAC</h3><p>Al bajar tu consumo de la red, evitas que CFE te pase a la tarifa de alto consumo, la más cara.</p></article>
+      <article class="tarjeta aparece"><div class="icono"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c4e538" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><h3>Una inversión que regresa</h3><p>Los paneles duran décadas y se pagan solos con lo que dejas de pagar a CFE. Después, el ahorro es tuyo.</p></article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- PROCESO -->
-  <section id="proceso">
-    <div class="envoltura">
-      <div class="titulo-seccion">
-        <span class="pre">Cómo trabajamos</span>
-        <h2>De tu recibo a tu sistema solar</h2>
-      </div>
-      <div class="pasos">
-        <article class="paso"><h3>Mándanos tu recibo</h3><p>Con una foto de tu recibo de CFE calculamos lo que necesitas.</p></article>
-        <article class="paso"><h3>Visita y cotización</h3><p>Revisamos tu techo y te damos una propuesta clara.</p></article>
-        <article class="paso"><h3>Instalación</h3><p>Instalamos tus paneles con material de calidad.</p></article>
-        <article class="paso"><h3>A ahorrar</h3><p>Te ayudamos con CFE y empiezas a producir tu energía.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <!-- COTIZADOR -->
-  <section class="cotiza" id="cotiza">
-    <div class="envoltura">
+<!-- ================= TUXTEPEC / DAC ================= -->
+<section style="padding-top:0">
+  <div class="env">
+    <div class="tux aparece">
       <div>
-        <h2>Cotiza gratis por WhatsApp</h2>
-        <p>Llena estos datos y se abre WhatsApp con tu mensaje listo. Solo tienes que enviarlo junto con la foto de tu recibo.</p>
+        <span class="etq" style="color:var(--lima)">Hecho para Tuxtepec</span>
+        <h2>Con este calor, el recibo sube… y la DAC está más cerca de lo que crees</h2>
+        <p>Si el promedio de tu consumo del último año pasa el límite de tu tarifa, CFE te quita el subsidio y te cambia a la tarifa DAC, donde cada kWh cuesta mucho más.</p>
         <ul>
-          <li>Sin compromiso</li>
-          <li>Te respondemos en horario de atención</li>
-          <li>Casas y negocios en Tuxtepec y la región</li>
+          <li>Te decimos qué tan cerca estás del límite con tu propio recibo.</li>
+          <li>Diseñamos el sistema para que bajes tu consumo de la red.</li>
+          <li>Si ya estás en DAC, es cuando más rápido recuperas tu inversión.</li>
         </ul>
       </div>
-      <form class="tarjeta" id="formulario">
-        <h3>Tu cotización</h3>
-        <label>Nombre<input name="nombre" required autocomplete="name" placeholder="Tu nombre"></label>
-        <div class="opciones" role="radiogroup" aria-label="Tipo de instalación">
-          <label><input type="radio" name="tipo" value="casa" checked> Casa</label>
-          <label><input type="radio" name="tipo" value="negocio"> Negocio</label>
-        </div>
-        <div class="dos-campos">
-          <label>Pago bimestral de luz<input name="recibo" inputmode="numeric" placeholder="Ej. 1,800"></label>
-          <label>Colonia o localidad<input name="colonia" placeholder="Ej. Centro"></label>
-        </div>
-        <button class="btn verde" type="submit">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="#0a2a44" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.1 1.2z"/></svg>
-          Enviar por WhatsApp
-        </button>
-        <p class="pequeno">Tus datos solo se usan para tu cotización.</p>
-      </form>
+      <div class="limites">
+        <h3>Límite mensual antes de pasar a DAC</h3>
+        <table>
+          <tr><td>Tarifa 1B</td><td>400 kWh</td></tr>
+          <tr><td>Tarifa 1C</td><td>850 kWh</td></tr>
+          <tr><td>Tarifa 1D</td><td>1,000 kWh</td></tr>
+        </table>
+        <small>Promedio mensual de los últimos 12 meses, según los límites de CFE para tarifa DAC.</small>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- OPINIONES -->
-  <section>
-    <div class="envoltura">
-      <div class="opiniones">
-        <div>
-          <div class="estrellas" aria-hidden="true">★★★★★</div>
-          <h2>¿Ya instalaste con nosotros?</h2>
-          <p>Tu opinión ayuda a más familias y negocios de Tuxtepec a decidirse por la energía solar. Déjanos tu reseña en Google: toma menos de un minuto.</p>
-          <a class="btn verde" href="https://www.google.com/maps/search/?api=1&query=Mas+Energy+Green+Tuxtepec" target="_blank" rel="noopener">Dejar mi opinión en Google</a>
-        </div>
-        <div class="qr">
-          <svg width="170" height="170" viewBox="0 0 29 29" shape-rendering="crispEdges" aria-label="Código QR de ejemplo">
-            <rect width="29" height="29" fill="#fff"/>
-            <g fill="#0a2a44">
-              <path d="M1 1h7v7H1zM2 2v5h5V2zM3 3h3v3H3z"/><path d="M21 1h7v7h-7zM22 2v5h5V2zM23 3h3v3h-3z"/><path d="M1 21h7v7H1zM2 22v5h5v-5zM3 23h3v3H3z"/>
-              <path d="M10 1h1v2h1V1h2v1h-1v2h2v2h-1v1h-2V5h-1V4h-1zM16 2h2v1h1v2h-2V4h-1zM10 6h1v2h-1zM12 8h2v1h1v2h-2v-1h-1zM9 9h2v1H9zM16 7h1v2h2v1h-3zM1 9h2v1h1v1H2v1H1zM5 9h3v1H7v2H5v-1h1v-1H5zM18 11h3v1h-1v2h-2zM22 9h2v2h-1v1h-1zM25 9h3v2h-1v2h-2v-2h1v-1h-1zM9 12h2v2h1v1H9zM13 13h3v2h-2v1h-1zM3 13h2v2H4v1H2v-2h1zM6 14h2v2H6zM17 15h1v2h2v1h-3zM21 14h2v2h1v1h-3zM25 15h3v1h-2v2h-1zM10 17h2v1h1v2h-2v-1h-1zM14 18h2v2h-2zM19 19h2v2h-1v1h-1zM22 19h1v2h2v1h-3zM26 19h2v3h-1v-2h-1zM10 21h2v1h2v2h-1v-1h-2zM15 21h2v2h1v1h-3zM20 23h3v1h-2v2h-1zM24 23h2v2h2v3h-2v-2h-1v-1h-1zM10 25h3v1h1v2h-2v-1h-2zM16 25h3v1h-1v2h-2zM21 27h2v1h-2z"/>
-            </g>
-          </svg>
-          <strong>Escanea y califícanos</strong><small>(QR de ejemplo)</small><br>
-          <small>Este QR va impreso en tu mostrador y en tus notas de instalación</small>
-        </div>
-      </div>
+<!-- ================= SERVICIOS ================= -->
+<section id="servicios" class="calc-fondo">
+  <div class="env">
+    <div class="cabeza aparece"><span class="etq">Servicios</span><h2>Todo lo que necesitas, con una sola empresa</h2></div>
+    <div class="servicios">
+      <article class="serv aparece"><div class="arte"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></div><div class="txt"><h3>Paneles para casa</h3><p>Sistemas residenciales del tamaño exacto de tu consumo.</p><a href="#calculadora">Calcular →</a></div></article>
+      <article class="serv aparece"><div class="arte"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"><path d="M3 21V9l6 3V9l6 3V5h6v16z"/><path d="M7 17h2M12 17h2M17 17h2"/></svg></div><div class="txt"><h3>Negocios y comercios</h3><p>Baja el gasto fijo de tu local, taller, oficina o bodega.</p><a href="#calculadora">Calcular →</a></div></article>
+      <article class="serv aparece"><div class="arte"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><div class="txt"><h3>Mantenimiento</h3><p>Limpieza y revisión para que tus paneles produzcan al máximo.</p><a href="#contacto">Agendar →</a></div></article>
+      <article class="serv aparece"><div class="arte"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div><div class="txt"><h3>Trámite con CFE</h3><p>Te acompañamos en la interconexión y el cambio a medidor bidireccional.</p><a href="#preguntas">Cómo funciona →</a></div></article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- UBICACIÓN -->
-  <section id="ubicacion" style="padding-top: 1rem">
-    <div class="envoltura">
-      <div class="titulo-seccion">
-        <span class="pre">Visítanos</span>
-        <h2>Estamos en Tuxtepec</h2>
+<!-- ================= PROCESO ================= -->
+<section>
+  <div class="env">
+    <div class="cabeza aparece"><span class="etq">Cómo trabajamos</span><h2>De tu recibo a tu sistema solar, en 4 pasos</h2></div>
+    <div class="linea-tiempo">
+      <div class="paso aparece"><div class="num">1</div><h3>Nos mandas tu recibo</h3><p>Por WhatsApp, con una foto. Revisamos tu consumo de todo el año.</p></div>
+      <div class="paso aparece"><div class="num">2</div><h3>Visita y propuesta</h3><p>Medimos tu techo y te damos una cotización clara, sin letras chiquitas.</p></div>
+      <div class="paso aparece"><div class="num">3</div><h3>Instalación</h3><p>Instalamos paneles, inversor y protecciones con personal capacitado.</p></div>
+      <div class="paso aparece"><div class="num">4</div><h3>CFE y a ahorrar</h3><p>Te acompañamos con el trámite y empiezas a generar tu energía.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALERÍA ================= -->
+<section style="padding-top:0">
+  <div class="env">
+    <div class="cabeza aparece"><span class="etq">Nuestro trabajo</span><h2>Instalaciones en Tuxtepec</h2></div>
+    <div class="galeria aparece">
+      <div class="foto f1"><span>Casa · Col. Centro</span></div>
+      <div class="foto f2"><span>Negocio · La Piragua</span></div>
+      <div class="foto f3"><span>Mantenimiento</span></div>
+      <div class="foto f4"><span>Inversor</span></div>
+      <div class="foto f5"><span>Antes y después</span></div>
+    </div>
+    <p class="galeria-nota">Aquí van las fotos y videos de sus instalaciones reales.</p>
+  </div>
+</section>
+
+<!-- ================= RESEÑAS ================= -->
+<section style="padding-top:0">
+  <div class="env">
+    <div class="resenas aparece">
+      <div>
+        <div class="estrellas" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="#ffc22e"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.6 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg><svg width="28" height="28" viewBox="0 0 24 24" fill="#ffc22e"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.6 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg><svg width="28" height="28" viewBox="0 0 24 24" fill="#ffc22e"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.6 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg><svg width="28" height="28" viewBox="0 0 24 24" fill="#ffc22e"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.6 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg><svg width="28" height="28" viewBox="0 0 24 24" fill="#ffc22e"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.6 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6z"/></svg>
+        </div>
+        <h2>¿Ya instalaste con nosotros? Cuéntale a Tuxtepec</h2>
+        <p>Tu opinión ayuda a otras familias y negocios a decidirse por la energía solar. Déjanos tu reseña en Google: toma menos de un minuto.</p>
+        <a class="btn btn-oscuro" href="https://www.google.com/maps/search/?api=1&query=Mas+Energy+Green+Tuxtepec" target="_blank" rel="noopener">Dejar mi opinión en Google</a>
       </div>
-      <div class="ubicacion">
-        <div class="contacto">
-          <div class="dato"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0e3a5c" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-            <div><strong>Dirección</strong><span>Av. Libertad 1717, La Piragua, 68310 San Juan Bautista Tuxtepec, Oax.</span></div></div>
-          <div class="dato"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0e3a5c" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div>
-            <div><strong>Teléfono y WhatsApp</strong><span><a href="tel:+522871182231">287 118 2231</a></span></div></div>
-          <div class="dato"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0e3a5c" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-            <div><strong>Horario</strong><span>Cierra a las 7:30 p.m. <em>(horario completo por confirmar)</em></span></div></div>
-          <a class="btn verde" href="https://www.google.com/maps/dir/?api=1&destination=Av.+Libertad+1717,+La+Piragua,+Tuxtepec,+Oax." target="_blank" rel="noopener">Cómo llegar</a>
-        </div>
-        <div class="mapa">
-          <iframe title="Mapa de Mas Energy Green" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-            src="https://www.google.com/maps?q=Av.+Libertad+1717,+La+Piragua,+68310+San+Juan+Bautista+Tuxtepec,+Oax.&output=embed"></iframe>
-        </div>
+      <div class="qr">
+        <svg width="170" height="170" viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="Código QR de ejemplo" style="margin:0 auto">
+          <rect width="29" height="29" fill="#fff"/><g fill="#071f33"><path d="M1 1h7v7H1zM2 2v5h5V2zM3 3h3v3H3zM21 1h7v7h-7zM22 2v5h5V2zM23 3h3v3h-3zM1 21h7v7H1zM2 22v5h5v-5zM3 23h3v3H3z"/><path d="M10 1h1v2h1V1h2v1h-1v2h2v2h-1v1h-2V5h-1V4h-1zM16 2h2v1h1v2h-2V4h-1zM10 6h1v2h-1zM12 8h2v1h1v2h-2v-1h-1zM9 9h2v1H9zM16 7h1v2h2v1h-3zM1 9h2v1h1v1H2v1H1zM5 9h3v1H7v2H5v-1h1v-1H5zM18 11h3v1h-1v2h-2zM22 9h2v2h-1v1h-1zM25 9h3v2h-1v2h-2v-2h1v-1h-1zM9 12h2v2h1v1H9zM13 13h3v2h-2v1h-1zM3 13h2v2H4v1H2v-2h1zM6 14h2v2H6zM17 15h1v2h2v1h-3zM21 14h2v2h1v1h-3zM25 15h3v1h-2v2h-1zM10 17h2v1h1v2h-2v-1h-1zM14 18h2v2h-2zM19 19h2v2h-1v1h-1zM22 19h1v2h2v1h-3zM26 19h2v3h-1v-2h-1zM10 21h2v1h2v2h-1v-1h-2zM15 21h2v2h1v1h-3zM20 23h3v1h-2v2h-1zM24 23h2v2h2v3h-2v-2h-1v-1h-1zM10 25h3v1h1v2h-2v-1h-2zM16 25h3v1h-1v2h-2zM21 27h2v1h-2z"/></g>
+        </svg>
+        <strong>Escanea y califícanos</strong>
+        <small>QR de ejemplo · el real va impreso en su mostrador y en sus notas de instalación</small>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- ================= PREGUNTAS ================= -->
+<section id="preguntas" class="calc-fondo">
+  <div class="env">
+    <div class="cabeza aparece"><span class="etq">Preguntas frecuentes</span><h2>Lo que todos preguntan antes de instalar</h2></div>
+    <div class="faq">
+      <details class="aparece"><summary>¿Funcionan los paneles en días nublados o de lluvia?</summary><p>Sí, producen menos que en un día soleado, pero siguen generando. Por eso el sistema se calcula con el promedio de todo el año y no con un solo día.</p></details>
+      <details class="aparece"><summary>¿Qué pasa con mi contrato de CFE?</summary><p>Sigues conectado a CFE. Se hace el trámite de interconexión y te cambian a un medidor bidireccional: la energía que produces de más durante el día se registra a tu favor y la usas en la noche o en días nublados.</p></details>
+      <details class="aparece"><summary>¿Necesito baterías?</summary><p>En la mayoría de los casos no. Con un sistema interconectado, CFE funciona como tu “batería”. Las baterías solo se recomiendan si quieres respaldo cuando se va la luz.</p></details>
+      <details class="aparece"><summary>¿Cuánto duran los paneles?</summary><p>Los paneles de buena calidad están hechos para funcionar más de 25 años con poca pérdida de rendimiento. Te explicamos la garantía de cada equipo en tu cotización.</p></details>
+      <details class="aparece"><summary>¿Cuánto espacio necesito en mi techo?</summary><p>Cada panel ocupa alrededor de 2.5 m². La calculadora de arriba te da un aproximado según tu consumo; en la visita medimos tu techo y revisamos sombras.</p></details>
+      <details class="aparece"><summary>¿Cuánto tarda la instalación?</summary><p>La instalación de una casa suele hacerse en pocos días. El trámite con CFE puede tardar algunas semanas más; nosotros te avisamos en qué va.</p></details>
+      <details class="aparece"><summary>¿Qué mantenimiento necesitan?</summary><p>Muy poco: limpieza de los paneles de vez en cuando y una revisión del sistema. Con el polvo y la lluvia de la región, te recomendamos cuándo hacerla.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTO ================= -->
+<section id="contacto">
+  <div class="env">
+    <div class="cabeza aparece"><span class="etq">Visítanos</span><h2>Estamos en Tuxtepec</h2></div>
+    <div class="contacto">
+      <div class="datos">
+        <div class="dato aparece"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0c3554" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><strong>Dirección</strong><span>Av. Libertad 1717, La Piragua, 68310 San Juan Bautista Tuxtepec, Oax.</span></div></div>
+        <div class="dato aparece"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0c3554" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div><div><strong>Teléfono y WhatsApp</strong><span><a href="tel:+522871182231">287 118 2231</a></span></div></div>
+        <div class="dato aparece"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0c3554" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><strong>Horario</strong><span>Cierra a las 7:30 p.m. <em>(horario completo por confirmar)</em></span></div></div>
+        <a class="btn btn-lima aparece" href="https://www.google.com/maps/dir/?api=1&destination=Av.+Libertad+1717,+La+Piragua,+Tuxtepec,+Oax." target="_blank" rel="noopener">Cómo llegar</a>
+      </div>
+      <div class="mapa aparece"><iframe title="Mapa de Mas Energy Green en Tuxtepec" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.+Libertad+1717,+La+Piragua,+68310+San+Juan+Bautista+Tuxtepec,+Oax.&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
-  <div class="envoltura">
+  <div class="env">
     <span>© 2027 Mas Energy Green · Energía solar en Tuxtepec, Oaxaca</span>
-    <span>Diseño de muestra por José Francisco López · <a href="https://wa.me/522871250170">287 125 0170</a></span>
+    <span>Propuesta de diseño por José Francisco López · <a href="https://wa.me/522871250170">287 125 0170</a></span>
   </div>
 </footer>
 
 <a class="flotante" href="https://wa.me/522871182231?text=Hola%2C%20quiero%20informes%20sobre%20paneles%20solares" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
   <svg width="32" height="32" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.1 1.2z"/></svg>
 </a>
+<nav class="barra-movil" aria-label="Contacto rápido">
+  <a href="tel:+522871182231"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Llamar</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=Av.+Libertad+1717,+La+Piragua,+Tuxtepec,+Oax." target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Llegar</a>
+  <a class="principal" href="#calculadora">Calcular ahorro</a>
+</nav>
+
+<!-- Panel para el dueño: qué incluye esta propuesta -->
+<div class="propuesta" id="propuesta" role="dialog" aria-modal="true" aria-labelledby="prop-tit">
+  <div class="caja">
+    <button class="cerrar" type="button" aria-label="Cerrar">×</button>
+    <span class="etq">Propuesta para Mas Energy Green</span>
+    <h2 id="prop-tit">Qué hace diferente a esta página</h2>
+    <ul>
+      <li><b>Calculadora de ahorro con datos de Tuxtepec:</b> el cliente pone su consumo y su pago, y ve cuántos paneles necesita, cuánto ahorra y en cuánto tiempo recupera su inversión.</li>
+      <li><b>Clientes que llegan ya calificados:</b> el botón de cotización les manda por WhatsApp el consumo, el pago, la tarifa y el sistema estimado de cada interesado.</li>
+      <li><b>Medidor de tarifa DAC:</b> muestra a cada cliente qué tan cerca está de perder el subsidio, el argumento de venta más fuerte en la región.</li>
+      <li><b>Preparada para aparecer en Google:</b> datos estructurados de negocio local, títulos y descripciones optimizados para “paneles solares Tuxtepec”.</li>
+      <li><b>Vista previa al compartir:</b> al mandar el enlace por WhatsApp o Facebook aparece una imagen con el mensaje de ahorro.</li>
+      <li><b>Pensada para celular:</b> barra fija con llamar, cómo llegar y calcular, siempre a un toque.</li>
+      <li><b>Rápida y sin plantillas:</b> diseño hecho a la medida, sin cargar programas pesados.</li>
+      <li><b>Sistema de reseñas:</b> sección y QR para que sus clientes los califiquen en Google.</li>
+    </ul>
+  </div>
+</div>
 
 <script>
-  document.getElementById('formulario').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var f = new FormData(this);
-    var partes = ['Hola, quiero una cotización de paneles solares.',
-      'Nombre: ' + (f.get('nombre') || '').trim(),
-      'Para: ' + (f.get('tipo') === 'negocio' ? 'mi negocio' : 'mi casa')];
-    if ((f.get('recibo') || '').trim()) partes.push('Pago bimestral de luz: $' + f.get('recibo').trim());
-    if ((f.get('colonia') || '').trim()) partes.push('Colonia: ' + f.get('colonia').trim());
-    partes.push('Les mando foto de mi recibo.');
-    window.open('https://wa.me/522871182231?text=' + encodeURIComponent(partes.join('\n')), '_blank', 'noopener');
-  });
+(() => {
+  const $ = s => document.querySelector(s);
+  const pesos = n => '$' + Math.round(n).toLocaleString('es-MX');
+  const SOL = 4.5;        // kWh por kW instalado al día (estimación conservadora para Tuxtepec)
+  const PANEL = 0.55;     // kW por panel
+  const M2 = 2.6;         // m² de techo por panel, con separación
+  const COSTO = [18000, 28000];  // pesos por kW instalado (referencia de mercado)
+
+  const kwh = $('#kwh'), kwhR = $('#kwh-r'), pago = $('#pago'), tarifa = $('#tarifa');
+
+  function calcula() {
+    const tipo = document.querySelector('input[name=tipo]:checked').value;
+    const consumoBim = Math.max(100, +kwh.value || 0);
+    const pagoBim = Math.max(0, +pago.value || 0);
+    const mes = consumoBim / 2;
+    const kwNecesarios = (mes / 30.4) / SOL;
+    const paneles = Math.max(2, Math.ceil(kwNecesarios / PANEL));
+    const kw = paneles * PANEL;
+    const cobertura = Math.min(1, (kw * SOL * 30.4) / mes);
+    const ahorroBim = pagoBim * cobertura * 0.9;          // quedan cargos mínimos
+    const ahorroAnual = ahorroBim * 6;
+    const inv = COSTO.map(c => kw * c);
+    const anios = inv.map(i => ahorroAnual > 0 ? i / ahorroAnual : Infinity);
+
+    $('#r-ahorro').textContent = pesos(ahorroAnual);
+    $('#r-paneles').textContent = paneles;
+    $('#r-kwp').textContent = kw.toFixed(1) + ' kW';
+    $('#r-techo').textContent = Math.round(paneles * M2) + ' m²';
+    $('#r-recupera').textContent = isFinite(anios[1])
+      ? (Math.max(1, Math.round(anios[0])) + '–' + Math.max(1, Math.round(anios[1])) + ' años') : '—';
+    $('#r-vis').innerHTML = '<i></i>'.repeat(Math.min(paneles, 40));
+
+    // Medidor DAC (solo casas)
+    const dac = $('#dac');
+    $('#campo-tarifa').style.display = tipo === 'casa' ? '' : 'none';
+    if (tipo !== 'casa') {
+      dac.style.display = 'none';
+    } else {
+      dac.style.display = '';
+      const t = tarifa.value;
+      let pct = 0, txt = '', color = '#c4e538';
+      if (t === 'dac') { pct = 100; color = '#e5533d';
+        txt = 'Ya pagas la tarifa más cara: es cuando los paneles se pagan más rápido.'; }
+      else if (t === '0') { pct = 0;
+        txt = 'Si no sabes tu tarifa, mándanos foto de tu recibo y te decimos qué tan cerca estás de la DAC.'; }
+      else { const lim = +t; pct = Math.round(mes / lim * 100);
+        color = pct >= 100 ? '#e5533d' : pct >= 75 ? '#ffb547' : '#c4e538';
+        txt = pct >= 100 ? `Tu consumo de este periodo (${Math.round(mes).toLocaleString('es-MX')} kWh al mes) ya pasa el límite de ${lim.toLocaleString('es-MX')} kWh. Si se mantiene así en el año, CFE te pasa a DAC.`
+            : pct >= 75 ? `Estás a ${(lim - Math.round(mes)).toLocaleString('es-MX')} kWh al mes del límite. En los meses de calor es fácil rebasarlo.`
+            : `Vas bien: estás lejos del límite de ${lim.toLocaleString('es-MX')} kWh al mes.`; }
+      $('#dac-pct').textContent = t === '0' ? '¿?' : Math.min(pct, 999) + '%';
+      $('#dac-barra').style.width = Math.min(pct, 100) + '%';
+      $('#dac-barra').style.background = color;
+      $('#dac-txt').textContent = txt;
+    }
+
+    // Mensaje de WhatsApp con todos los datos (el negocio recibe clientes ya calificados)
+    const tarifaTxt = tipo === 'casa' ? tarifa.options[tarifa.selectedIndex].text : 'Negocio';
+    const msg = [
+      'Hola, quiero una cotización de paneles solares.',
+      '• Para: ' + (tipo === 'casa' ? 'mi casa' : 'mi negocio'),
+      '• Consumo: ' + consumoBim.toLocaleString('es-MX') + ' kWh al bimestre',
+      '• Pago: ' + pesos(pagoBim) + ' al bimestre',
+      '• Tarifa: ' + tarifaTxt,
+      '• La calculadora me sugiere ' + paneles + ' paneles (' + kw.toFixed(1) + ' kW)',
+      'Les mando foto de mi recibo.'
+    ].join('\n');
+    $('#enviar').href = 'https://wa.me/522871182231?text=' + encodeURIComponent(msg);
+  }
+
+  kwh.addEventListener('input', () => { kwhR.value = kwh.value; calcula(); });
+  kwhR.addEventListener('input', () => { kwh.value = kwhR.value; calcula(); });
+  [pago, tarifa].forEach(el => el.addEventListener('input', calcula));
+  document.querySelectorAll('input[name=tipo]').forEach(el => el.addEventListener('change', calcula));
+  calcula();
+
+  // Ejemplo de la portada (mismo cálculo, consumo de 1,500 kWh y $4,200)
+  (function ejemplo() {
+    const mes = 750, pagoBim = 4200, paneles = Math.ceil((mes / 30.4) / SOL / PANEL);
+    const cob = Math.min(1, paneles * PANEL * SOL * 30.4 / mes);
+    const despues = pagoBim - pagoBim * cob * 0.9;
+    $('#p-antes').textContent = pesos(pagoBim);
+    $('#p-despues').textContent = pesos(despues);
+    $('#p-col-despues').style.height = Math.max(6, despues / pagoBim * 85) + '%';
+    $('#p-ahorro').textContent = pesos((pagoBim - despues) * 6);
+  })();
+
+  // Aparición al hacer scroll
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+  }), { threshold: .12 }) : null;
+  document.querySelectorAll('.aparece').forEach(el => io ? io.observe(el) : el.classList.add('visible'));
+
+  // Panel de la propuesta
+  const prop = $('#propuesta');
+  const abrir = () => { prop.classList.add('abierta'); prop.querySelector('.cerrar').focus(); };
+  const cerrar = () => { prop.classList.remove('abierta'); $('#ver-propuesta').focus(); };
+  $('#ver-propuesta').addEventListener('click', abrir);
+  prop.querySelector('.cerrar').addEventListener('click', cerrar);
+  prop.addEventListener('click', e => { if (e.target === prop) cerrar(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && prop.classList.contains('abierta')) cerrar(); });
+})();
 </script>
 </body>
 </html>
