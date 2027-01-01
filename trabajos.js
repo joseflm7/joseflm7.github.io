@@ -1,5 +1,13 @@
 const TRABAJOS = [
   {
+    titulo: "Racha · sistema para gimnasios",
+    fecha: "2027-01",
+    descripcion:
+      "Control de entrada con el código QR del celular o de la credencial, leído con la cámara de cualquier tablet, teléfono o computadora, y que sigue funcionando sin internet. Cobros, corte de caja, avisos de pago por WhatsApp, un contador del dinero que esos avisos recuperan y un modo sencillo con botones grandes. Lo vendo en línea con New Era Solutions.",
+    etiquetas: ["Python", "FastAPI", "React", "SQLite", "PWA", "Docker"],
+    archivo: "https://joseflm7.github.io/racha/demo/"
+  },
+  {
     titulo: "Libreta · administración para pymes",
     fecha: "2026-12",
     descripcion:
