@@ -38,7 +38,7 @@ const TRABAJOS = [
     titulo: "Prospecta · buscador de clientes",
     fecha: "2026-12",
     descripcion:
-      "Herramienta de escritorio que busca negocios locales en Google Places y OpenStreetMap, detecta qué les falta (página web, fotos, reseñas, horario), arma un mensaje personalizado y lleva el seguimiento, los proyectos vendidos y las visitas de cada página. Se actualiza sola.",
+      "Herramienta de escritorio que busca negocios locales en Google Places y OpenStreetMap, detecta qué les falta (página web, fotos, reseñas, horario), busca en varias ciudades de una tanda, aprende de tus respuestas qué negocios contestan más para escribirles primero, arma mensajes personalizados con hasta tres seguimientos y lleva los proyectos vendidos y las visitas de cada página. Se actualiza sola.",
     etiquetas: ["Python", "FastAPI", "React", "Google Places API", "Cloudflare Analytics"],
     descarga: "https://github.com/joseflm7/prospecta/releases/latest",
     repo: "https://github.com/joseflm7/prospecta"
